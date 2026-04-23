@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.graph-container {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #f9fafb;
+}
+
+.node {
+  cursor: pointer;
+}
+
+.link {
+  fill: none;
+  stroke-width: 2px;
+}
+
+.link.bottleneck {
+  stroke: #ef4444;
+  stroke-width: 3px;
+}
+
+.link.normal {
+  stroke: #10b981;
+}
+
+.link.saturated {
+  stroke: #f59e0b;
+}
+
+.node-label {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.edge-label {
+  font-size: 10px;
+  fill: #6b7280;
+}
+
+.tooltip {
+  position: absolute;
+  text-align: center;
+  padding: 8px;
+  font-size: 12px;
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  border-radius: 4px;
+  pointer-events: none;
+}
